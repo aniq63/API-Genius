@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Files
+demo.py
+# Folders
+logs
+frontend/node_modules/
+frontend/dist/

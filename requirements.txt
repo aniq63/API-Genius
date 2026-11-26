@@ -1,0 +1,14 @@
+sqlalchemy
+supabase
+psycopg[binary,pool]
+langgraph
+langgraph-checkpoint-postgres
+langchain-groq
+fastapi
+uvicorn
+requests
+python-dotenv
+pytest
+pathlib
+uvicorn
+fastapi
